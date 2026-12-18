@@ -1,0 +1,15 @@
+# PINS configuration TEMPLATE. The application reads ENVIRONMENT VARIABLES (below); this file documents them.
+# Copy to config/pins.ini (git-ignored) if you want a place to note local values. Never commit passwords.
+#
+# PINS_DB_PATH                path of the SQLite demo database (must carry the demo marker; local path only)
+# PINS_PORT                   HTTP port, default 8085 (always bound to 127.0.0.1)
+# PINS_DEMO_PASSWORD          used only by `dbtool provision` to set the password of the 12 seeded demo users
+# PINS_BATCH_USER             optional: user the built-in job scheduler signs in as (e.g. demo05)
+# PINS_BATCH_PASSWORD         optional: that user's password (environment only)
+# PINS_JOB_INTERVAL_SECONDS   optional: scheduler period, default 3600
+#
+# Business settings (session timeout, lockout, search limit, approval limits) live in the pins_config table and are edited
+# by an administrator on the Administration page.
+[pins]
+db_path = data/pins-demo.db
+port = 8085

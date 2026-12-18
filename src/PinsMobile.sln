@@ -1,0 +1,21 @@
+
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+# UNVERIFIED: written from memory of the VS2008 solution format; never opened in Visual Studio.
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PinsMobile", "PinsMobile\PinsMobile.csproj", "{5C8D1A4E-3B7F-4E21-9A60-7D2F1B0C4E11}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C8D1A4E-3B7F-4E21-9A60-7D2F1B0C4E11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C8D1A4E-3B7F-4E21-9A60-7D2F1B0C4E11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C8D1A4E-3B7F-4E21-9A60-7D2F1B0C4E11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C8D1A4E-3B7F-4E21-9A60-7D2F1B0C4E11}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

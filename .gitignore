@@ -1,0 +1,28 @@
+# Local databases and config with real settings
+*.db
+*.db-journal
+data/
+config/pins.ini
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated
+build/
+dist/
+*.zip
+*.log
+
+# Visual Studio / .NET Compact Framework build output
+bin/
+obj/
+*.suo
+*.user
+*.sdf
+*.cab
+*.exe
+*.dll
+*.pdb
